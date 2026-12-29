@@ -31,7 +31,7 @@ A organização parte do meu [repositório de estudos em Java](https://github.co
 ## Estrutura do repositório
 
 ```text
-go-aula/
+go/
 ├── estudos/
 │   ├── 01-variaveis/           # declarações, tipos e constantes
 │   ├── 02-operadores/         # aritmética, lógica, comparação e atribuição
@@ -109,7 +109,7 @@ go vet ./...
 go test ./...
 ```
 
-`go test` executará testes quando houver arquivos `*_test.go`. Por enquanto, o repositório ainda não possui testes automatizados. O módulo atual se chama `example/hello`; quando o endereço definitivo no GitHub for definido, o campo `module` poderá acompanhar esse endereço.
+`go test` executará testes quando houver arquivos `*_test.go`. Por enquanto, o repositório ainda não possui testes automatizados. O módulo se chama `github.com/pauloqueirozz01/go`, acompanhando o endereço deste repositório no GitHub.
 
 ## Como registrar uma solução
 
